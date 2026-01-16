@@ -1,4 +1,4 @@
-# Kubernetes - Zero To Heroo
+# Kubernetes - Zero To Advanve
 
 If you're considering a 𝐂𝐚𝐫𝐞𝐞𝐫 𝐢𝐧 𝐃𝐞𝐯𝐎𝐩𝐬, here are some essential technologies you’ll need to master: 💼🚀  
 
